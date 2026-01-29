@@ -1,0 +1,93 @@
+input_root: ./Overlap_Datasources_Label/100%
+output_root: ./Outputs/Overlap_Datasources_Label/100%
+config:
+  - enabled: true
+    source: efmt_engine__gdt_corecomponent/
+    mode: schema
+    dbs:
+      - name: efmt_engine
+      - name: gdt_corecomponent
+      #- name: onepm_project
+      #- name: gdt_wbselementlevel1
+      #- name: ksp_proj
+
+    algo:
+      - coma_rel
+      #- ct_learning not working
+      - cupid_rel #-> done
+      #- distribution_rel #-> done
+      #- jaccard_dist_rel #-> done
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim not working
+      - similarity_flood_rel #-> done
+      #- two_phase not working
+
+  - enabled: true
+    source: gdt_corecomponent__onepm_project/
+    mode: schema
+    dbs:
+      #- name: efmt_engine
+      - name: gdt_corecomponent
+      - name: onepm_project
+      #- name: gdt_wbselementlevel1
+      #- name: ksp_proj
+
+    algo:
+      - coma_rel
+      #- ct_learning not working
+      - cupid_rel #-> done
+      #- distribution_rel #-> done
+      #- jaccard_dist_rel #-> done
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim not working
+      - similarity_flood_rel #-> done
+      #- two_phase not working
+
+  - enabled: true
+    source: gdt_wbselementlevel1__onepm_project/
+    mode: schema
+    dbs:
+      #- name: efmt_engine
+      #- name: gdt_corecomponent
+      - name: onepm_project
+      - name: gdt_wbselementlevel1
+      #- name: ksp_proj
+
+    algo:
+      - coma_rel
+      #- ct_learning not working
+      - cupid_rel #-> done
+      #- distribution_rel #-> done
+      #- jaccard_dist_rel #-> done
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim not working
+      - similarity_flood_rel #-> done
+      #- two_phase not working
+
+  - enabled: true
+    source: ksp_proj__efmt_engine/
+    mode: schema
+    dbs:
+      - name: efmt_engine
+      #- name: gdt_corecomponent
+      #- name: onepm_project
+      #- name: gdt_wbselementlevel1
+      - name: ksp_proj
+
+    algo:
+      - coma_rel
+      #- ct_learning not working
+      - cupid_rel #-> done
+      #- distribution_rel #-> done
+      #- jaccard_dist_rel #-> done
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim not working
+      - similarity_flood_rel #-> done
+      #- two_phase not working
+
+
+

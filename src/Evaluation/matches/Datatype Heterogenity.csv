@@ -1,0 +1,3 @@
+Source-Table-Name,Source-Column,Target-Table-Name,Target-Column,Match,Source-Key,Target-Key
+onepm_project,C_ContractStartDate,ksp_proj,ERDAT,1,C_PROJECTID,JOIN
+onepm_project,C_ForecastContractEndDate,ksp_proj,ENDAT,1,C_PROJECTID,JOIN

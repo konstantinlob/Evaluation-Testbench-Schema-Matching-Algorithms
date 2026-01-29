@@ -1,0 +1,24 @@
+input_root: ./DataSources
+output_root: ./Outputs
+config:
+  - enabled: false
+    mode: rel
+    #rows: 100
+    source: Chinook/
+    dbs:
+      - name: Chinook
+    algo:
+      #- coma_rel
+      #- ct_learning
+      #- cupid_rel
+      #- distribution_rel
+      #- jaccard_dist_rel
+      #- magneto_ft_bp
+      #- magneto_ft_llm
+      - magneto_zs_bp
+      #- magneto_zs_llm
+      #- max_val_sim NOT WORKING
+      - similarity_flood_rel
+      #- two_phase
+      #- emdi NOT IMPLEMENTED - pyjedai as an alternative
+      #- semprop NOT IMPLEMENTED - pyjedai as an alternative

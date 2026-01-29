@@ -1,0 +1,11 @@
+table,rows,cols
+efmt_engine.csv,1636,23
+gdt_corecomponent.csv,17488,41
+gdt_unit.csv,9754,38
+gdt_wbselementlevel1.csv,887,29
+ksp_kna1.csv,60027,217
+ksp_proj.csv,302601,130
+onepm_customer.csv,76156,99
+onepm_project.csv,77699,973
+sfdc_account.csv,137552,271
+sfdc_location.csv,67636,79

@@ -1,0 +1,17 @@
+Source-Table-Name,Source-Column,Target-Table-Name,Target-Column,Match,Source-Key,Target-Key
+ksp_proj,PSPID,efmt_engine,Project,1,PSPID,Project
+efmt_engine,AEIC,gdt_corecomponent,Aeic,1,AEIC,Aeic
+efmt_engine,EngineType,gdt_corecomponent,EquipmentType,1,AEIC,Aeic
+efmt_engine,EngineType,gdt_corecomponent,EquipmentType,1,AEIC,Aeic
+gdt_wbselementlevel1,Wupid,onepm_project,C_WUPID,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,Country,onepm_project,COUNTRY,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,StartDate,onepm_project,STARTDATE,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,WbsElement,onepm_project,C_PROJECTID,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,ProjectType,onepm_project,PROJECTTYPE,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,ProjectCategory,onepm_project,C_PROJECTCATEGORY,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,ProjectDefinition,onepm_project,C_ERPPROJECTDEFINITION,1,WbsElement,C_PROJECTID
+gdt_wbselementlevel1,ProjectCurrency,onepm_project,C_PROJECTCURRENCYINSAP_CURRENCY,1,WbsElement,C_PROJECTID
+gdt_corecomponent,UnitID,onepm_project,C_SFDCUNITID,1,EquipmentNumber,C_EQUIPMENTSERIALNUMBER
+gdt_corecomponent,EquipmentType,onepm_project,C_EQUIPMENTTYPE,1,EquipmentNumber,C_EQUIPMENTSERIALNUMBER
+gdt_corecomponent,EquipmentNumber,onepm_project,C_EquipmentSerialNumber,1,EquipmentNumber,C_EQUIPMENTSERIALNUMBER
+ksp_proj,SCOPE,onepm_project,C_SCOPE,1,JOIN,C_PROJECTID

@@ -1,0 +1,25 @@
+input_root: ./DataSources
+output_root: ./Outputs
+config:
+  - enabled: false
+    #rows: 100
+    source: WDC t2d wh/
+    mode: schema
+    dbs:
+      - name: dbpedia_t2d_sm_wh
+      - name: webtables_t2d_sm_wh
+    algo:
+      #- coma_rel #done
+      #- ct_learning #aufgehängt
+      #- cupid_rel #done
+      - distribution_rel #done
+      #- jaccard_dist_rel #slow
+      #- magneto_ft_bp #not working
+      #- magneto_ft_llm #no api key
+      #- magneto_zs_bp #doing
+      #- magneto_zs_llm #no api key
+      #- max_val_sim not working
+      - similarity_flood_rel #done
+      #- two_phase
+      #- emdi NOT IMPLEMENTED - pyjedai as an alternative
+      #- semprop NOT IMPLEMENTED - pyjedai as an alternative

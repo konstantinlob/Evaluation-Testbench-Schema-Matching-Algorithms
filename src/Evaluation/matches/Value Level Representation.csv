@@ -1,0 +1,8 @@
+Source-Table-Name,Source-Column,Target-Table-Name,Target-Column,Match,Source-Key,Target-Key
+onepm_project,C_ProjectID,ksp_proj,PSPID,1,C_PROJECTID,JOIN
+gdt_wbselementlevel1,Wbselement,ksp_proj,PSPID,1,WbsElement,JOIN
+onepm_project,C_ProjectID,efmt_engine,Project,1,C_PROJECTID,JOIN
+gdt_wbselementlevel1,Wbselement,efmt_engine,Project,1,WbsElement,JOIN
+ksp_proj,PSPID,efmt_engine,Project,1,JOIN,JOIN
+
+

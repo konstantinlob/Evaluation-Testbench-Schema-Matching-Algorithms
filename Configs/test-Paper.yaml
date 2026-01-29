@@ -1,0 +1,223 @@
+input_root: ./DataSources
+output_root: ./Outputs
+config:
+  - enabled: true
+    source: Paper_new/
+    mode: schema
+    dbs:
+      - name: eFMT
+      - name: GDT
+      #- name: KSP
+      #- name: OnePM
+      #- name: SFDC
+
+    algo:
+      - coma_rel
+      #- ct_learning not working
+      - cupid_rel #-> done
+      - distribution_rel #-> done
+      - jaccard_dist_rel #-> done
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim not working
+      - similarity_flood_rel #-> done
+      #- two_phase not working
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      - name: eFMT
+      #- name: GDT
+      - name: KSP
+      #- name: OnePM
+      #- name: SFDC
+
+    algo:
+      - coma_rel #-> done
+      #- ct_learning
+      - cupid_rel #-> done
+      - distribution_rel #-> done
+      - jaccard_dist_rel #-> done
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim
+      - similarity_flood_rel #-> done
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      - name: eFMT
+      #- name: GDT
+      #- name: KSP
+      - name: OnePM
+      #- name: SFDC
+
+    algo:
+      - coma_rel #-> done
+      #- ct_learning
+      - cupid_rel #-> done
+      #- distribution_rel -> fail
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim
+      - similarity_flood_rel #-> done
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      - name: eFMT
+      #- name: GDT
+      #- name: KSP
+      #- name: OnePM
+      - name: SFDC
+
+    algo:
+      - coma_rel #-> d
+      #- ct_learning
+      - cupid_rel #-> d
+      #- distribution_rel
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> d
+      - magneto_zs_bp #-> d
+      #- max_val_sim
+      - similarity_flood_rel #-> d
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      #- name: eFMT
+      - name: GDT
+      - name: KSP
+      #- name: OnePM
+      #- name: SFDC
+
+    algo:
+      - coma_rel #-> done
+      #- ct_learning
+      - cupid_rel #-> done
+      - distribution_rel #-> done
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim
+      - similarity_flood_rel #-> done
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      #- name: eFMT
+      - name: GDT
+      #- name: KSP
+      - name: OnePM
+      #- name: SFDC
+
+    algo:
+      - coma_rel #-> done
+      #- ct_learning
+      - cupid_rel #-> done
+      #- distribution_rel -> fail
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim
+      - similarity_flood_rel #-> done
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      #- name: eFMT
+      - name: GDT
+      #- name: KSP
+      #- name: OnePM
+      - name: SFDC
+
+    algo:
+      - coma_rel #-> d
+      #- ct_learning
+      - cupid_rel #-> d
+      #- distribution_rel
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> d
+      - magneto_zs_bp #-> d
+      #- max_val_sim
+      - similarity_flood_rel #-> d
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      #- name: eFMT
+      #- name: GDT
+      - name: KSP
+      - name: OnePM
+      #- name: SFDC
+
+    algo:
+      - coma_rel #-> done
+      #- ct_learning
+      - cupid_rel #-> done
+      #- distribution_rel -> fail
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> done
+      - magneto_zs_bp #-> done
+      #- max_val_sim
+      - similarity_flood_rel #-> done
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      #- name: eFMT
+      #- name: GDT
+      - name: KSP
+      #- name: OnePM
+      - name: SFDC
+
+    algo:
+      - coma_rel #-> d
+      #- ct_learning
+      - cupid_rel #-> d
+      #- distribution_rel
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> d
+      - magneto_zs_bp #-> d
+      #- max_val_sim
+      - similarity_flood_rel #-> d
+      #- two_phase
+
+  - enabled: true
+    source: Paper_new
+    mode: schema
+    dbs:
+      #- name: eFMT
+      #- name: GDT
+      #- name: KSP
+      - name: OnePM
+      - name: SFDC
+
+    algo:
+      - coma_rel #-> d
+      #- ct_learning
+      - cupid_rel #-> d
+      #- distribution_rel
+      #- jaccard_dist_rel
+      - magneto_ft_bp #-> d
+      - magneto_zs_bp #-> d
+      #- max_val_sim
+      - similarity_flood_rel #-> d
+      #- two_phase
+
